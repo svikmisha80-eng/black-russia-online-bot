@@ -1,4 +1,1 @@
-aiogram>=3.7,<4.0
-requests>=2.31
-beautifulsoup4>=4.12
-python-dotenv>=1.0
+python-telegram-bot>=22.0,<23.0\naiohttp>=3.9.0\nbeautifulsoup4>=4.12.0\n
